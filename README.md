@@ -106,31 +106,31 @@ DELETE	/api/orders/:id	Delete Order
    ![alt text](screenshots/01-project-structure.png)
 
 2. User Service
-   ![alt text](image.png)
+   ![alt text](screenshots/02-user-service.png)
 
 3. Product Service
-   ![alt text](image-1.png)
+   ![alt text](screenshots/03-product-service.png)
 
 4. Order Creation
-   ![alt text](image-2.png)
+   ![alt text](screenshots/04-order-creation.png)
 
 5. Get All Orders
-   ![alt text](image-3.png)
+   ![alt text](screenshots/05-get-all-orders.png)
 
 6. Update Order
-   ![alt text](image-4.png)
+   ![alt text](screenshots/06-update-order.png)
 
 7. API Gateway
-   ![alt text](image-5.png)
+   ![alt text](screenshots/07-api-gateway.png)
 
 8. MongoDB Users Collection
-   ![alt text](image-6.png)
+   ![alt text](image-3.png)
 
 9. MongoDB Products Collection
-   ![alt text](image-7.png)
+   ![alt text](image-2.png)
 
 10. MongoDB Orders Collection
-    ![alt text](image-8.png)
+    ![alt text](image-1.png)
 
 ⚙️ Installation & Setup
 
