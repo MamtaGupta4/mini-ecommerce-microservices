@@ -123,14 +123,17 @@ DELETE	/api/orders/:id	Delete Order
 7. API Gateway
    ![alt text](screenshots/07-api-gateway.png)
 
-8. MongoDB Users Collection
-   ![alt text](image.png)
+8. **MongoDB Users Collection**
 
-9. MongoDB Orders Collection
-   ![alt text](image-1.png)
+   ![MongoDB Users](screenshots/08-users-database.png)
 
-10. MongoDB Products Collection
-    ![alt text](image-2.png)
+9. **MongoDB Orders Collection**
+
+   ![MongoDB Orders](screenshots/09-orders-database.png)
+
+10. **MongoDB Products Collection**
+
+    ![MongoDB Products](screenshots/10-products-database.png)
 
 ⚙️ Installation & Setup
 
